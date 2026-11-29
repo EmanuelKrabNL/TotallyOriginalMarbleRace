@@ -6,7 +6,7 @@
 > [!NOTE]
 > This devlog is mirrored from [Half Life](https://halflife.hackclub.com) ([open the project](https://halflife.hackclub.com/projects/cmv70mrv10og701n05t7qwrtq)). Editing it here will not change the platform's copy, and the next sync overwrites this file.
 
-> Yeah so a marble race, but much cooler -EDIT LATER-
+> A fully working marble race which is printable in a single print! Made using merbl track guide from hack club! Made fully with onshape. Also has a plinko start and a tumbler so winner isnt decided at start...!
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
