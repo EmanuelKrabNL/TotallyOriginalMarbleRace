@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 2 | Tier 1 | 14.3h | 4 |
+| Week 2 | Tier 1 | 7.6h | 4 |
 
 ## Contents
 
@@ -23,13 +23,13 @@
 
 ### 2026-10-13: Work session
 
-**1.73h**
+**1h** _(1.73h logged, adjusted by a reviewer)_
 
 [Timelapse](https://lookout.hackclub.com/api/media/e04a435b-ce86-47c1-a289-2c09541e88a5/video.mp4)
 
 ### 2026-10-18: long work day, was busy the whole week so only had one day to finish it all...
 
-**9.97h**
+**4h** _(9.97h logged, adjusted by a reviewer)_
 
 long work day, was busy the whole week so only had one day to finish it all...
 
