@@ -21,9 +21,7 @@ Well, its a marble race, how does it work?: You put in the marble, hope it wins 
 # Who will mainly use it?
 Probably my little sister, she likes these types of things!
 
-Item,Qty,Supplier,Cost/item,Total Cost,link
-3D-printed marble race track with supports (9600 Resin),1,JLCPCB / JLC3DP,$16.70,$16.70,"https://jlcpcb.com/user-center/orderDetails/?batchNum=W2026112307093001&type=myOrdersBatchSecendLevelRecordNoPay&batchOrderStatus=fileReview&batchBookingStatus=0&orderType=order_pcb,order_tdp"
-Estimated total shipping,1,,,$8.00,
+
 
 Here are some images: 
 <img width="720" height="656" alt="image" src="https://github.com/user-attachments/assets/9e829a81-9f4a-42b4-883d-2e28fb080059" />
