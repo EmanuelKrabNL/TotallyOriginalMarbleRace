@@ -21,11 +21,17 @@ Well, its a marble race, how does it work?: You put in the marble, hope it wins 
 # Who will mainly use it?
 Probably my little sister, she likes these types of things!
 
-
+# Bill of Materials (BOM)
+| Item | Qty | Supplier | Cost/item | Total cost |
+| --- | ---: | --- | ---: | ---: |
+| 3D-printed marble race track with supports (9600 Resin) | 1 | [JLCPCB / JLC3DP](https://jlc3dp.com/) | $16.70 | $16.70 |
+| Estimated shipping | | | | $8.00 |
+| **Estimated total** | | | | **$24.70** |
 
 Here are some images: 
 <img width="720" height="656" alt="image" src="https://github.com/user-attachments/assets/9e829a81-9f4a-42b4-883d-2e28fb080059" />
 <img width="732" height="633" alt="image" src="https://github.com/user-attachments/assets/a11e79a0-27ae-4342-8dd6-6169b7de1849" />
+
 
 
 Editable CAD: [Onshape document](https://cad.onshape.com/documents/f282ce37227c5bf2a42a9f50/w/86724d744ab9bed824c49b64/e/7692bfd57c45e7745be96f45).
